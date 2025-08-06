@@ -1,0 +1,2 @@
+Esta carpeta es para almacenar la clase gestor (y otras funcionalidades extra), la cual es el programa en si y lo que se exportara 
+a la clase ventana, que se engargara de mostrar visualmente toda la funcionalidad de la clase gestor.

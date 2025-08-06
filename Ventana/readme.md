@@ -1,0 +1,2 @@
+Esta carpeta es para almacenar la clase ventana (y otras funcionalidades extra), su proposito es 
+mostrar visualmente (mediante Tkinter/CustomTkinter) las funcionalidades principales de la clase gestor.
